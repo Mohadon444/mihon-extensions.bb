@@ -1,0 +1,23 @@
+apply plugin: 'com.android.library'
+apply plugin: 'kotlin-android'
+
+ext {
+    extName = 'Snow Translator'
+    pkgNameSuffix = 'en.snowtranslator'
+    extClass = '.SnowTranslator'
+    extVersionCode = 1
+    libVersion = '1.6'
+}
+
+android {
+    namespace 'en.snowtranslator'
+    compileSdk 34
+    defaultConfig {
+        minSdk 21
+        targetSdk 34
+    }
+}
+
+dependencies {
+    implementation project(':lib:i18n')
+}
